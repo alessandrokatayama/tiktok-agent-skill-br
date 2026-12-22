@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tiktok-agent-skill-br",
+  "description": "Pacote de skills de TikTok para Claude, em português do Brasil",
+  "owner": {
+    "name": "Alessandro Katayama",
+    "url": "https://github.com/alessandrokatayama"
+  },
+  "plugins": [
+    {
+      "name": "tiktok-agent-br",
+      "description": "Dezessete skills de Claude para cuidar de uma ou várias contas de TikTok em português do Brasil: roteiro com nota de gancho, legenda, modo foto, LIVE, TikTok Shop, auditoria, anúncios, crise e um humanizador.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/alessandrokatayama/tiktok-agent-skill-br"
+    }
+  ]
+}

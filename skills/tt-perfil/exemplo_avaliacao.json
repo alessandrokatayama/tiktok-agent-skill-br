@@ -1,0 +1,53 @@
+{
+ "conta": "@sua_conta",
+ "itens": {
+  "nome": {
+   "nota": 2,
+   "motivo": "só o nome, nenhuma palavra que alguém pesquisa"
+  },
+  "bio": {
+   "nota": 3,
+   "motivo": "três substantivos e um emoji de café"
+  },
+  "tres_fixados": {
+   "nota": 0,
+   "motivo": "nada fixado"
+  },
+  "assunto_claro": {
+   "nota": 6,
+   "motivo": "seis de nove no assunto"
+  },
+  "capas_legiveis": {
+   "nota": 4,
+   "motivo": "rosto no meio de uma frase, sem texto"
+  },
+  "link": {
+   "nota": 4,
+   "motivo": "vai para o site, não para onde a venda fecha"
+  },
+  "foto": {
+   "nota": 4,
+   "motivo": "rosto visível, mas foto de corpo inteiro"
+  },
+  "arroba": {
+   "nota": 5,
+   "motivo": "legível, mas diferente das outras redes"
+  },
+  "playlists": {
+   "nota": 0,
+   "motivo": "nenhuma"
+  },
+  "atividade_recente": {
+   "nota": 4,
+   "motivo": "postou há 9 dias e não respondeu comentário"
+  },
+  "transparencia": {
+   "nota": 4,
+   "motivo": "rótulo de publi em um de dois vídeos"
+  },
+  "tipo_de_conta": {
+   "nota": 2,
+   "motivo": "comercial, sem botão de contato"
+  }
+ }
+}

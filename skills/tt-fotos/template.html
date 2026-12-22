@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>{{TITULO}}</title>
+<style>
+  /* Template do modo foto do /tt-fotos: 1080x1920 (9:16), um slide por
+     <section>. O padding deixa o texto fora da interface do TikTok: abas em
+     cima, legenda embaixo e botões na direita (ver SOURCES.md). Fonte mínima
+     32px. Uma cor de destaque só (--destaque); troque pela cor da conta.
+     Para gerar os arquivos, rode render.py. */
+  :root { --destaque: #111111; --fundo: #ffffff; --texto: #111111; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; background: #eee; color: var(--texto); }
+  section.slide {
+    width: 1080px; height: 1920px; background: var(--fundo);
+    page-break-after: always; position: relative; overflow: hidden;
+    padding: 240px 180px 660px 120px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  section.slide:last-child { page-break-after: auto; }
+  .numero { position: absolute; top: 240px; right: 180px; font-size: 32px; color: #888; }
+  .arroba { position: absolute; bottom: 680px; left: 120px; font-size: 32px; color: #888; }
+  h1 { font-size: 96px; line-height: 1.05; text-transform: uppercase; }
+  h2 { font-size: 64px; line-height: 1.15; }
+  p { font-size: 40px; line-height: 1.4; margin-top: 32px; }
+  .promessa { font-size: 40px; margin-top: 32px; color: #444; }
+  .destaque { color: var(--destaque); }
+  ul { list-style: none; margin-top: 32px; }
+  ul li { font-size: 40px; line-height: 1.4; margin-top: 24px; }
+  ul li::before { content: "— "; }
+  section.capa { background: var(--destaque); color: #fff; }
+  section.capa .promessa { color: #ddd; }
+  section.capa .numero, section.capa .arroba { color: #bbb; }
+  section.cta { text-align: center; }
+  section.cta h2 { font-size: 72px; }
+</style>
+</head>
+<body>
+<!--SLIDES-->
+</body>
+</html>
