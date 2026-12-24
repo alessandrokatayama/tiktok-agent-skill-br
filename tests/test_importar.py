@@ -130,3 +130,15 @@ def test_pautas_aceita_o_xlsx_do_studio(tmp_path):
     assert r.returncode == 0, r.stderr
     d = json.loads(r.stdout)
     assert d["fonte"] == "export" and [x["titulo"] for x in d["resultados"]] == ["v3"]
+
+
+def test_tsv_copiado_de_print_com_celula_vazia_e_amostra_pequena(arquivo):
+    p = arquivo("titulo\tvisualizacoes\tcompartilhamentos\tnovos seguidores\nVídeo 1\t1.240\t12\t3\nVídeo 2\t310\t\t\n")
+    r = rodar("tt-auditoria/importar.py", str(p))
+    assert r.returncode == 0, r.stderr
+    assert "AMOSTRA PEQUENA: 2" in r.stdout
+
+
+def test_dez_videos_nao_levam_o_aviso_de_amostra(arquivo):
+    p = arquivo("titulo\tvisualizacoes\n" + "".join(f"V{i}\t{100 + i}\n" for i in range(10)))
+    assert "AMOSTRA PEQUENA" not in rodar("tt-auditoria/importar.py", str(p)).stdout

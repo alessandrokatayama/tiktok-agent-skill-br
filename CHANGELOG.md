@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0
+
+Saiu do primeiro teste com uma conta real, de animação sem fala e só com celular.
+
+- `/tt-video`: `visual.py` e `visual.json`, a avaliação do gancho visual para
+  vídeo sem fala. São sete itens sobre os dois primeiros segundos, dados por quem
+  viu os quadros. Os pesos ainda não foram medidos. O `gancho.py` deixa de ser
+  usado nesses vídeos e em legenda de outra língua.
+- `/tt-auditoria`: caminho por print para quem só tem o celular, já que o
+  aplicativo não exporta as análises.
+- `importar.py`: avisa quando há menos de 10 vídeos, porque a ordem pode ser acaso.
+- Comando `tt visual`.
+
 ## 1.0.0
 
 Primeira versão. Portada do

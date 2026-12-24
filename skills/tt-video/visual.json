@@ -1,0 +1,14 @@
+{
+  "version": "1.0-br",
+  "total": 100,
+  "note": "Sete itens sobre os dois primeiros segundos de um vídeo sem fala. Os pesos são julgamento editorial, ainda não medidos com vídeos reais. Quem dá a nota precisa ter visto os quadros.",
+  "items": [
+    {"id": "acontecimento", "points": 20, "full_marks": "Algo já está acontecendo no primeiro quadro: cai, corre, estoura, derrete.", "common_fail": "Todos parados esperando a cena começar."},
+    {"id": "movimento", "points": 20, "full_marks": "O sujeito se mexe antes de 0,5 segundo, com direção clara.", "common_fail": "Só a câmera anda, ou só o fundo se mexe."},
+    {"id": "sujeito_claro", "points": 15, "full_marks": "Em uma olhada dá para dizer quem é o protagonista.", "common_fail": "Cinco elementos do mesmo tamanho disputando o olho."},
+    {"id": "pergunta", "points": 15, "full_marks": "A imagem deixa uma dúvida que só o resto do vídeo resolve.", "common_fail": "O primeiro quadro já mostra o final."},
+    {"id": "enquadramento", "points": 10, "full_marks": "O sujeito está grande e dentro da área segura, longe da legenda e dos botões.", "common_fail": "Plano aberto, com a ação no rodapé."},
+    {"id": "sem_som", "points": 10, "full_marks": "Dá para entender a cena no mudo.", "common_fail": "A graça depende de um som que muita gente não ouve."},
+    {"id": "som", "points": 10, "full_marks": "Quem está com som ouve a ação junto com ela, desde o começo.", "common_fail": "Silêncio ou música genérica no primeiro segundo."}
+  ]
+}

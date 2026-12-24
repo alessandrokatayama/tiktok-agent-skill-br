@@ -6,7 +6,8 @@ description: >-
   tela e um mapa de batidas cronometrado, na voz do usuário e com nota antes de
   gravar. Use sempre que o usuário pedir um vídeo, roteiro de vídeo curto,
   gancho, locução, "faz um vídeo sobre X", "o que eu falo nesse vídeo", ou
-  estiver prestes a gravar sem a primeira frase.
+  estiver prestes a gravar sem a primeira frase. Serve também para vídeo sem fala
+  (animação, comida, objeto), com avaliação do gancho visual.
 ---
 
 # tt-video
@@ -23,14 +24,34 @@ trabalho de outra.
 
 Transforma uma ideia crua num vídeo que alguém assiste até o fim.
 
-Três ferramentas ficam nesta pasta e as três rodam de verdade. Use as três.
+As ferramentas desta pasta rodam de verdade. Use as que servem ao vídeo.
 Não avalie o gancho no olho e não chute a duração.
 
 ```bash
 python3 gancho.py ganchos.txt                 # ranqueia as opções de gancho
 python3 gancho.py --gancho "uma frase"        # avalia uma só
 python3 batidas.py roteiro.txt --alvo 30      # mapa de batidas antes de gravar
+python3 visual.py exemplo_visual.json         # vídeo sem fala: o gancho visual
 ```
+
+## Vídeo sem fala: o gancho é a cena
+
+O `gancho.py` avalia **frase falada em português**. Em animação, comida, objeto,
+ASMR ou legenda em outra língua a nota dele não vale: não rode e não mostre.
+Nesses vídeos quem prende é a imagem:
+
+1. Peça prints de 0s, 1s e 2s, ou o prompt da cena, se ela ainda não foi gerada.
+   Sem ver os quadros não dê nota: a capa não é o primeiro quadro.
+2. Pontue os sete itens de `visual.json`, com o motivo de cada um (`visual.py
+   --modelo` imprime o formato), e rode o `visual.py`. Dá para pôr vários vídeos
+   no mesmo arquivo e comparar.
+3. Conserte o item da seta `->`. Quase sempre é cortar o começo e entrar com a
+   ação já em andamento.
+4. Mexa só no que o usuário pediu: não acrescente personagem, objeto nem
+   ingrediente à cena para ganhar ponto.
+
+Os pesos são julgamento editorial, ainda não medidos. Depois de publicar, a
+retenção aos 3 segundos manda mais que esta nota.
 
 ## Medir a nota antes de acreditar nela
 

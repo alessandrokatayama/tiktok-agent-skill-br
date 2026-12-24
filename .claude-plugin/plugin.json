@@ -1,7 +1,7 @@
 {
   "name": "tiktok-agent-br",
   "description": "Dezessete skills de Claude para TikTok em português do Brasil, para uma ou várias contas: vídeo a partir de 26 fórmulas de gancho com nota e mapa de batidas, pesquisa do que está funcionando no nicho, legendas revisadas (limite de 5 hashtags, busca, publi do CONAR), modo foto, LIVE, TikTok Shop com ranking de produtos, nota do perfil, plano semanal no horário de Brasília, comentários, respostas, parcerias, reaproveitamento, auditoria com o arquivo do TikTok Studio, anúncios com custo por resultado, gestão de crise, um humanizador que tira a cara de IA, comando único tt e rotina semanal. Nada é postado sem você.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Alessandro Katayama",
     "url": "https://github.com/alessandrokatayama"

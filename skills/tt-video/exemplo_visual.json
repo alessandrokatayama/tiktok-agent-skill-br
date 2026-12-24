@@ -1,0 +1,28 @@
+{
+  "videos": [
+    {
+      "nome": "Exemplo A: pão pula da torradeira",
+      "notas": {
+        "acontecimento": {"nota": 18, "motivo": "o pão já está no ar no quadro 1"},
+        "movimento": {"nota": 17, "motivo": "sobe reto, rápido"},
+        "sujeito_claro": {"nota": 13, "motivo": "só o pão está em foco"},
+        "pergunta": {"nota": 11, "motivo": "não se vê onde ele cai"},
+        "enquadramento": {"nota": 7, "motivo": "um pouco pequeno"},
+        "sem_som": {"nota": 9, "motivo": "entende no mudo"},
+        "som": {"nota": 6, "motivo": "o clique entra atrasado"}
+      }
+    },
+    {
+      "nome": "Exemplo B: pão parado no prato",
+      "notas": {
+        "acontecimento": {"nota": 3, "motivo": "nada acontece até 2,5 s"},
+        "movimento": {"nota": 4, "motivo": "só a câmera se aproxima"},
+        "sujeito_claro": {"nota": 10, "motivo": "pão no centro, com louça em volta"},
+        "pergunta": {"nota": 4, "motivo": "parece foto de cardápio"},
+        "enquadramento": {"nota": 8, "motivo": "dentro da área segura"},
+        "sem_som": {"nota": 6, "motivo": "entende, mas não há o que entender"},
+        "som": {"nota": 2, "motivo": "música genérica"}
+      }
+    }
+  ]
+}
