@@ -9,7 +9,7 @@ Em vez de lembrar o caminho de cada script, use os verbos:
   tt auditar lia [--export Content.xlsx]  auditoria a partir do export do TikTok Studio
   tt pautas --de coletados.tsv       os vídeos que explodiram, contra o normal da própria conta
   tt swipe coletados.tsv             ranking de vídeos coletados pelo múltiplo
-  tt gancho ganchos.txt              e os outros: roteiro, calibrar, legenda, perfil, plano,
+  tt gancho ganchos.txt              e os outros: visual, roteiro, calibrar, legenda, perfil, plano,
                                      fotos, shop, humanizar, detectar, anuncios, importar
   tt rotina instalar                 roda tudo sozinho toda semana (e: rodar, remover, status)
 
@@ -49,6 +49,7 @@ FERRAMENTAS = {
     "roteiro": (os.path.join(S, "tt-video", "batidas.py"), "mapa de batidas do roteiro"),
     "calibrar": (os.path.join(S, "tt-video", "calibrar.py"), "calibra a nota do gancho no seu acervo"),
     "legenda": (os.path.join(S, "tt-legenda", "legenda.py"), "revisa a legenda e o corte do feed"),
+    "visual": (os.path.join(S, "tt-video", "visual.py"), "nota do gancho visual, para vídeo sem fala"),
     "perfil": (os.path.join(S, "tt-perfil", "pontuar.py"), "nota do perfil"),
     "plano": (os.path.join(S, "tt-plano", "exportar.py"), "exporta o plano semanal para .ics e CSV"),
     "fotos": (os.path.join(S, "tt-fotos", "render.py"), "gera as imagens do modo foto"),

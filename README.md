@@ -62,7 +62,7 @@ skill lê esse arquivo.
 | comando | o que faz |
 | --- | --- |
 | `/tt-contas` | Várias contas no mesmo pacote: uma pasta por conta, com voz, swipe file, histórico e plano separados, e a skill de persona de cada uma. |
-| `/tt-video` | Uma ideia vira vídeo. Três ganchos a partir de [26 fórmulas](skills/tt-video/ganchos.json), com nota, depois o roteiro, o texto de tela e o mapa de batidas cronometrado. |
+| `/tt-video` | Uma ideia vira vídeo. Três ganchos a partir de [26 fórmulas](skills/tt-video/ganchos.json), com nota, depois o roteiro, o texto de tela e o mapa de batidas cronometrado. Vídeo sem fala tem avaliação própria, a do gancho visual. |
 | `/tt-viral` | O que está funcionando no seu nicho, ranqueado pelo múltiplo sobre a mediana de cada conta, com o nome da fórmula. |
 | `/tt-legenda` | A legenda revisada: o que aparece antes do "mais", termos de busca, cinco hashtags, um pedido e a publi no lugar certo. |
 | `/tt-fotos` | Post de fotos (modo foto): a capa, o texto de cada imagem e as artes em 1080x1920. |
@@ -75,7 +75,7 @@ skill lê esse arquivo.
 | `/tt-resposta` | Os comentários do seu vídeo, separados por valor, e quais viram resposta em vídeo. |
 | `/tt-parceria` | Proposta de publi, pedido de amostra, collab e os dois follow-ups. |
 | `/tt-reaproveitar` | Um vídeo longo, podcast ou LIVE vira uma semana de vídeos que se sustentam sozinhos. |
-| `/tt-auditoria` | Lê o arquivo do TikTok Studio e termina no que parar e no que fazer mais. |
+| `/tt-auditoria` | Lê o arquivo do TikTok Studio, ou prints do celular, e termina no que parar e no que fazer mais. |
 | `/tt-anuncios` | CPM, CPC, custo por resultado e ROAS do TikTok Ads Manager, e rascunho de Spark Ads. |
 | `/tt-crise` | Severidade, resposta em 1 hora e em 24 horas, e o que nunca fazer. |
 
@@ -100,6 +100,7 @@ tt contas criar lia --arroba @lia       # cria, lista, troca e configura contas
 tt auditar lia --export Content.xlsx    # o arquivo da aba Conteúdo do TikTok Studio
 tt pautas --de coletados.tsv            # os vídeos que explodiram, contra a própria conta
 tt shop conferir roteiro.txt            # promessa, urgência e publi faltando
+tt visual avaliacao.json                # gancho visual, para vídeo sem fala
 tt painel --abrir                       # todas as suas contas numa página
 tt rotina instalar                      # atualiza pautas e painel toda semana
 tt ajuda                                # lista tudo

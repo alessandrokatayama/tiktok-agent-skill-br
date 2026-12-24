@@ -40,6 +40,10 @@ tela, o TikTok está certo. Consultas de **22/12/2026**, salvo indicação.
   documento oficial.
   https://cut.pro/pt-BR/blog/programa-recompensas-tiktok-quanto-paga-2026
 
+- **Exportar as análises só pelo computador** (`tt-auditoria`): o aplicativo não
+  tem a opção, e conta pessoal geralmente não exporta. Consulta de 24/12/2026.
+  https://www.sozee.ai/resources/export-tiktok-analytics-data/
+
 ## As fontes não concordam
 
 - **Seguidores para ser afiliado do TikTok Shop** (`tt-shop`): um guia diz 1.000
@@ -61,6 +65,8 @@ tela, o TikTok está certo. Consultas de **22/12/2026**, salvo indicação.
 
 ## Não verificado
 
+- **Pesos do gancho visual** (`tt-video/visual.json`): julgamento editorial nosso,
+  sem medição.
 - **Corte da legenda em 90 caracteres**: estimativa conservadora nossa. Meça no
   seu celular e use `--corte`.
 - **4.000 caracteres na legenda de vídeo pelo aplicativo**: número corrente, sem

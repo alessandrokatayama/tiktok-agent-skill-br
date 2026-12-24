@@ -283,7 +283,10 @@ def render(a, faltando, out=sys.stdout):
         print("\n  Sem coluna de alcance: as taxas acima são por view.", file=out)
     if faltando:
         print("\n  Sem coluna para: " + ", ".join(faltando) +
-              " — essas métricas ficaram em branco. Exporte de novo com elas, se quiser.", file=out)
+              " — essas métricas ficaram em branco. Baixe de novo com elas, ou copie dos prints do aplicativo.", file=out)
+    if len(a["ranqueados"]) < 10:
+        print(f"\n  AMOSTRA PEQUENA: {len(a['ranqueados'])} vídeo(s). A ordem acima pode ser acaso; "
+              "não descarte tema nem formato só por ela.", file=out)
     print(file=out)
 
 

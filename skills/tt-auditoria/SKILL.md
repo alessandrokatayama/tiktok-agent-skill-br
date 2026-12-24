@@ -36,7 +36,7 @@ Peça o que o usuário tiver:
 - Ou só os posts e as visualizações, que dá para uma primeira passada.
 
 Melhor ainda é o arquivo do **TikTok Studio no computador**: Análises, aba
-**Conteúdo**, baixar dados. O `importar.py` lê o .xlsx ou o .csv e calcula
+**Conteúdo**, baixar ou exportar dados. O `importar.py` lê o .xlsx ou o .csv e calcula
 múltiplo, envios e seguidores:
 
 ```bash
@@ -47,6 +47,34 @@ python3 importar.py conteudo.csv --json
 O arquivo da aba Visão geral não serve, porque tem uma linha por dia; o script
 recusa e avisa. Quando não há coluna de público alcançado, as taxas saem por
 view em vez de por alcance, e a saída diz isso.
+
+### Só tem o celular, ou o botão não aparece
+
+O aplicativo não exporta as análises. "Baixar seus dados", nas configurações, é
+outra coisa: um arquivo de privacidade, que não serve aqui. No computador o botão
+também pode faltar em conta pessoal ou com análises recém-ativadas. Não mande
+trocar para conta comercial só por isso, porque ela perde músicas.
+
+Siga por print, nesta ordem, e pare quando tiver o suficiente:
+
+1. Análises → **Conteúdo** → principais publicações, com as views de cada vídeo.
+2. As análises do melhor e do pior vídeo: tempo médio, quantos assistiram até o
+   fim, a curva de retenção, compartilhamentos, salvamentos e novos seguidores.
+3. Aba **Espectadores**, com os locais, quando há dúvida sobre idioma ou público.
+
+Copie os números para um TSV e rode o mesmo script. Só a coluna de views é
+obrigatória, e o que o print não mostra fica vazio, nunca estimado:
+
+```
+titulo	visualizacoes	compartilhamentos	novos seguidores
+Vídeo 1	1.240	12	3
+Vídeo 2	310		
+```
+
+Diga na resposta que os números vieram de print. "Há 3 dias" é data aproximada, e
+a lista de principais publicações pode não ter todos os vídeos.
+
+### O que ele aceita
 
 Ele aceita as colunas em português ou inglês e números como o TikTok mostra ("4.100", "48 mil",
 "1,2 mi"). Só a coluna de visualizações é obrigatória; as outras, quando
