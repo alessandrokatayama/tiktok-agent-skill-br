@@ -75,7 +75,7 @@ skill lê esse arquivo.
 | `/tt-resposta` | Os comentários do seu vídeo, separados por valor, e quais viram resposta em vídeo. |
 | `/tt-parceria` | Proposta de publi, pedido de amostra, collab e os dois follow-ups. |
 | `/tt-reaproveitar` | Um vídeo longo, podcast ou LIVE vira uma semana de vídeos que se sustentam sozinhos. |
-| `/tt-auditoria` | Lê o arquivo do TikTok Studio, ou prints do celular, e termina no que parar e no que fazer mais. |
+| `/tt-auditoria` | Lê o arquivo do TikTok Studio, ou prints do celular, mostra onde as pessoas saem do vídeo e termina no que parar e no que fazer mais. |
 | `/tt-anuncios` | CPM, CPC, custo por resultado e ROAS do TikTok Ads Manager, e rascunho de Spark Ads. |
 | `/tt-crise` | Severidade, resposta em 1 hora e em 24 horas, e o que nunca fazer. |
 
@@ -101,6 +101,7 @@ tt auditar lia --export Content.xlsx    # o arquivo da aba Conteúdo do TikTok S
 tt pautas --de coletados.tsv            # os vídeos que explodiram, contra a própria conta
 tt shop conferir roteiro.txt            # promessa, urgência e publi faltando
 tt visual avaliacao.json                # gancho visual, para vídeo sem fala
+tt retencao curva.tsv --acao 1,6        # onde as pessoas saem do vídeo
 tt painel --abrir                       # todas as suas contas numa página
 tt rotina instalar                      # atualiza pautas e painel toda semana
 tt ajuda                                # lista tudo

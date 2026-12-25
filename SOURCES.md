@@ -65,6 +65,8 @@ tela, o TikTok está certo. Consultas de **22/12/2026**, salvo indicação.
 
 ## Não verificado
 
+- **Faixas do `retencao.py`** (30 pontos na abertura, 3 por segundo no meio, final
+  duas vezes mais rápido que o meio): escolha nossa, sem medição.
 - **Pesos do gancho visual** (`tt-video/visual.json`): julgamento editorial nosso,
   sem medição.
 - **Corte da legenda em 90 caracteres**: estimativa conservadora nossa. Meça no

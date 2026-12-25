@@ -1,6 +1,6 @@
 [project]
 name = "tiktok-agent-skill-br"
-version = "1.1.0"
+version = "1.2.0"
 description = "Skills de TikTok para o Claude, em português do Brasil"
 requires-python = ">=3.10"
 dependencies = []
