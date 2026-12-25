@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0
+
+- `/tt-auditoria`: `retencao.py` lê a curva de retenção copiada do aplicativo e
+  separa a perda da abertura, do meio e do final. Com `--acao`, mostra quanta
+  gente saiu antes de a primeira coisa acontecer. As faixas são nossas.
+- `/tt-video`: em vídeo gerado por IA, manda conferir se o prompt ou a imagem
+  inicial abre com a cena parada.
+- Comando `tt retencao`.
+
 ## 1.1.0
 
 Saiu do primeiro teste com uma conta real, de animação sem fala e só com celular.

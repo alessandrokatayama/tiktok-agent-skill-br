@@ -9,7 +9,7 @@ Em vez de lembrar o caminho de cada script, use os verbos:
   tt auditar lia [--export Content.xlsx]  auditoria a partir do export do TikTok Studio
   tt pautas --de coletados.tsv       os vídeos que explodiram, contra o normal da própria conta
   tt swipe coletados.tsv             ranking de vídeos coletados pelo múltiplo
-  tt gancho ganchos.txt              e os outros: visual, roteiro, calibrar, legenda, perfil, plano,
+  tt gancho ganchos.txt              e os outros: visual, retencao, roteiro, calibrar, legenda, perfil, plano,
                                      fotos, shop, humanizar, detectar, anuncios, importar
   tt rotina instalar                 roda tudo sozinho toda semana (e: rodar, remover, status)
 
@@ -42,6 +42,7 @@ FERRAMENTAS = {
     "verificar": (os.path.join(AQUI, "verificar.py"), "confere a instalação"),
     "contas": (os.path.join(S, "tt-contas", "contas.py"), "cria, lista, troca e configura contas"),
     "painel": (os.path.join(S, "tt-auditoria", "painel.py"), "todas as suas contas numa página"),
+    "retencao": (os.path.join(S, "tt-auditoria", "retencao.py"), "onde as pessoas saem do vídeo, pela curva"),
     "importar": (os.path.join(S, "tt-auditoria", "importar.py"), "importa as análises do TikTok Studio"),
     "pautas": (os.path.join(S, "tt-viral", "pautas.py"), "os vídeos que explodiram, contra a própria conta"),
     "swipe": (os.path.join(S, "tt-viral", "swipe.py"), "ranking de vídeos coletados pelo múltiplo"),

@@ -47,6 +47,9 @@ Nesses vídeos quem prende é a imagem:
    no mesmo arquivo e comparar.
 3. Conserte o item da seta `->`. Quase sempre é cortar o começo e entrar com a
    ação já em andamento.
+   Se o vídeo é gerado por IA, olhe o **prompt e a imagem inicial**: um trecho
+   como "0-1s: everyone waits", ou uma imagem com todos parados, faz o vídeo abrir
+   parado. A imagem inicial já precisa mostrar a ação no meio.
 4. Mexa só no que o usuário pediu: não acrescente personagem, objeto nem
    ingrediente à cena para ganhar ponto.
 

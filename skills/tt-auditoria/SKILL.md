@@ -74,6 +74,29 @@ Vídeo 2	310
 Diga na resposta que os números vieram de print. "Há 3 dias" é data aproximada, e
 a lista de principais publicações pode não ter todos os vídeos.
 
+### A curva de retenção, que vale mais que as views
+
+No aplicativo: Análises → Conteúdo → toque no vídeo → Visão geral → **Taxa de
+retenção**. Arraste o botão embaixo do gráfico, que mostra a porcentagem de cada
+segundo, ou leia do print. Anote de 6 a 10 pontos, com 0, 1, 2 e 3 segundos, o
+começo do fim e o último segundo, e rode:
+
+```bash
+python3 retencao.py exemplo_retencao.tsv
+python3 retencao.py curva.tsv --acao 1,6 --views 225
+```
+
+`--acao` é o segundo em que a primeira coisa acontece no vídeo. Ponto lido no olho
+é aproximado: diga isso. Leia assim:
+
+- **Cai na abertura e depois se sustenta:** a ideia é boa, a entrada é lenta. Só
+  mexa no começo. Em vídeo sem fala, passe para o gancho visual do `/tt-video`.
+- **Cai sem parar no meio:** falta mudança a cada batida.
+- **Cai no fim:** a entrega já passou e o vídeo continuou. Termine antes.
+
+Não mande excluir e repostar o que já saiu: a curva antiga é a base de comparação.
+Mude **uma coisa** no próximo vídeo e compare a retenção aos 2 segundos.
+
 ### O que ele aceita
 
 Ele aceita as colunas em português ou inglês e números como o TikTok mostra ("4.100", "48 mil",
@@ -115,7 +138,7 @@ Com os cinco melhores e os cinco piores lado a lado, procure o que separa uns
 dos outros, e esteja disposto a concluir algo de que o usuário não vai gostar:
 
 - **Retenção aos 3 segundos.** Se os melhores e os piores diferem aqui, é o
-  gancho e nada mais, e todo o resto é distração.
+  gancho e nada mais, e todo o resto é distração. Use o `retencao.py`.
 - **Fórmula de gancho.** Quais números de `tt-video/ganchos.json` estão nos
   cinco melhores?
 - **Formato.** Vídeo, fotos ou LIVE cortada.
@@ -134,7 +157,7 @@ melhor que inventar um.
 ## A distinção que economiza meses
 
 **Vídeo com view e sem seguidor não é vídeo que falhou, é problema de perfil.**
-vídeo sem view é problema de gancho. Separe os dois antes de recomendar qualquer
+Vídeo sem view é problema de gancho. Separe os dois antes de recomendar qualquer
 coisa. Se o alcance de não seguidores é alto e seguidores por alcance é baixo,
 pare de reescrever gancho e vá para o `/tt-perfil`.
 
